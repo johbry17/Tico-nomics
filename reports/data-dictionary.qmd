@@ -86,4 +86,4 @@ The study does not cover bilateral assistance, IMF or IDB financing, domestic bo
 
 ---
 
-*[Overview](overview.qmd) · [Analysis](analysis.qmd) · [Methodology](methodology.qmd)*
+*The [Overview](overview.qmd) introduces the study and its central narrative. [Analysis](analysis.qmd) presents the findings drawn from these sources, while [Methods](methodology.qmd) explains how the records were reconciled, processed, and analyzed.*

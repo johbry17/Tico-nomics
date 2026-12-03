@@ -105,4 +105,4 @@ Shared formatting, classification, and export functions are maintained in `funct
 
 ---
 
-*[Overview](overview.qmd) · [Analysis](analysis.qmd) · [Data](data-dictionary.qmd)*
+*The [Overview](overview.qmd) presents the central narrative, and [Analysis](analysis.qmd) presents the resulting evidence and findings. Consult [Data](data-dictionary.qmd) for source documentation, coverage, and variable definitions.*

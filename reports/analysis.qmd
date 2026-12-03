@@ -720,4 +720,4 @@ withTags({
 
 ---
 
-*See [Data Dictionary](data-dictionary.qmd) for source documentation and [Methodology](methodology.qmd) for research design.*
+*Return to the [Overview](overview.qmd) for the central narrative and principal findings. [Data](data-dictionary.qmd) documents the underlying sources, coverage, financial measures, and indicators; [Methods](methodology.qmd) explains project reconciliation, calculations, classifications, and analytical decisions.*

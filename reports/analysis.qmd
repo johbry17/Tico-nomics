@@ -7,6 +7,18 @@ The World Bank Group's relationship with Costa Rica changed in scale, compositio
 
 This analysis examines those patterns alongside Costa Rica's economic trajectory. It distinguishes approved commitments from amounts ultimately retained or disbursed, and treats the IFC and MIGA portfolios separately from IBRD lending.
 
+## Three institutions, different roles
+
+The World Bank Group is not a single lender. Three of its institutions appear in this story, each through a different kind of engagement.
+
+The **International Bank for Reconstruction and Development (IBRD)** lends to governments. Its loans supported Costa Rican public institutions, policy reforms, and investment projects. This is the central financing record examined here.
+
+The **International Finance Corporation (IFC)** invests in private companies and financial institutions. Its role was not to finance the Costa Rican government, but to support private-sector activity, including major investments in energy and financial services.
+
+The **Multilateral Investment Guarantee Agency (MIGA)** provides political-risk guarantees to private investors. Its involvement in a major toll-road concession illustrates a third channel: helping manage risks that might otherwise deter investment.
+
+These are different forms of finance, not pieces of one lending total. Together, they show how the World Bank Group engaged with Costa Rica through public lending, private investment, and risk guarantees.
+
 ```{r setup}
 #| include: false
 library(here)

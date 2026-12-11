@@ -298,22 +298,23 @@ for (render_mode in c("light", "dark")) {
   )
 
   timeline_2000s <- tibble(
-    year = c(2000, 2009),
-    label_x = c(2000, 2006),
-    label_y = c(200, 675),
-    leader_x = c(2000, 2006.3),
-    leader_y = c(190, 750),
-    start_offset = c(8, 8),
-    hjust = c(0.5, 1),
+    year = c(2000, 2008, 2009),
+    label_x = c(2000, 2004, 2006),
+    label_y = c(200, 400, 675),
+    leader_x = c(2000, 2004, 2006.3),
+    leader_y = c(190, 390, 750),
+    start_offset = c(8, 8, 8),
+    hjust = c(0.5, 0.5, 1),
     label = c(
       "Ecomarkets\n2000 · $32.6M",
+      "Cat DDO\n2008 · $100M",
       "Public Finance and \nCompetitiveness DPL\n2009 · $500M"
     )
   )
   make_timeline_period(
     2000,
     2009,
-    c(2000, 2009),
+    c(2000, 2008, 2009),
     "2000s: Diversification and environmental finance",
     "Conservation finance, disaster preparedness, and crisis-era budget support.",
     timeline_2000s,

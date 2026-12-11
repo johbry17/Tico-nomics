@@ -2,7 +2,7 @@
 title: "The World Bank Group in Costa Rica"
 subtitle: "A 45-year story of development, changing priorities, and an evolving relationship"
 author: "Bryan Johns"
-date: "November 2026"
+date: "December 2026"
 date-format: "MMMM YYYY"
 format:
   html:
@@ -27,55 +27,47 @@ That model would be tested. A debt crisis forced economic adjustment. Trade libe
 
 The World Bank was part of this story, but it was not its author. It brought financing, policy advice, and changing ideas about development. Costa Rica brought its own institutions, political choices, and ambitions. Their relationship evolved as both changed, sometimes reinforcing the same priorities and sometimes pulling in different directions.
 
-This is the story of that relationship from 1980 to 2025: how its scale, instruments, and priorities changed, and what those changes reveal about development finance in a country that followed a path of its own.
+This is the story of that relationship from 1980 to 2025: how its scale, instruments, and priorities changed, and what those changes reveal about development finance in a country that followed a path of its own. The relationship will evolve from one of emergency macro-lending to one of selective, high-value investments and technical advice as Costa Rica consolidated its status as a stable economy, eventually becoming high-income.
 
-## Three institutions, different roles
-
-The World Bank Group is not a single lender. Three of its institutions appear in this story, each through a different kind of engagement.
-
-The **International Bank for Reconstruction and Development (IBRD)** lends to governments. Its loans supported Costa Rican public institutions, policy reforms, and investment projects. This is the central financing record examined here.
-
-The **International Finance Corporation (IFC)** invests in private companies and financial institutions. Its role was not to finance the Costa Rican government, but to support private-sector activity, including major investments in energy and financial services.
-
-The **Multilateral Investment Guarantee Agency (MIGA)** provides political-risk guarantees to private investors. Its involvement in a major toll-road concession illustrates a third channel: helping manage risks that might otherwise deter investment.
-
-These are different forms of finance, not pieces of one lending total. Together, they show how the World Bank Group engaged with Costa Rica through public lending, private investment, and risk guarantees.
+>**A note on the World Bank Group:** The World Bank Group comprises several institutions. This study covers three: the International Bank for Reconstruction and Development (IBRD), which lends to governments; the International Finance Corporation (IFC), which invests in private companies; and the Multilateral Investment Guarantee Agency (MIGA), which provides political-risk guarantees to investors. Each institution has a distinct approach and role in financing development. The following narrative primarily focuses on IBRD lending.
 
 ## Forty-five years of IBRD lending
 
 Between 1980 and 2025, the IBRD approved 35 projects in Costa Rica, with approximately $4.6 billion in original principal. Adjusted for US inflation, that is roughly $6.2 billion in 2025 dollars.
 
-The total is substantial, but the relationship was never a steady flow of financing. It moved in episodes: structural adjustment during the debt crisis, a politically controversial loan cancelled in the 1990s, renewed policy lending and environmental finance in the 2000s, major investments in public institutions in the 2010s, and an unusually concentrated series of operations in the 2020s.
+The total is substantial, but the relationship was never a steady flow of financing. It moved in fits and starts: structural adjustment during the eighties debt crisis, a politically controversial loan cancelled in the 1990s, renewed policy lending and environmental finance in the 2000s, major investments in public institutions in the 2010s, and an unusually concentrated series of large operations in the 2020s.
 
-The timeline is the spine of the story. The important question is not simply how much the Bank lent, but what Costa Rica and the Bank were trying to do when their priorities met.
+The timeline is the spine of the story. Like any good financial relationship, dollar amounts in and of themselves are only the headline to what Costa Rica and the Bank were trying to do when their priorities met.
 
 ```{r #fig-ibrd-timeline}
 #| fig-cap: "IBRD lending to Costa Rica, 1980–2025. Annual approved principal, shown in nominal and inflation-adjusted dollars."
 knitr::include_graphics(here("figures", "fig1_ibrd_timeline.png"))
 ```
 
-## The 1980s: reform under pressure
+## The 1980s: _la crisis_ and reform under pressure
 
-Costa Rica entered the 1980s in crisis. Falling export earnings, rising international interest rates, fiscal imbalances, and regional instability converged in a severe balance-of-payments and debt crisis. In August 1981, the government suspended debt-service payments to commercial creditors. Output contracted, unemployment rose, and inflation reached roughly 90 percent in 1982.
+Costa Rica entered the 1980s in crisis. Global oil prices spiked in the late 1970s while the prices of key exports (coffee, bananas, sugar, and beef) collapsed. The government borrowed heavily to cover its bills. The US interest rate Volcker shock hit the country like a sledgehammer. Falling export earnings, rising international interest rates, fiscal imbalances, and regional instability converged in a severe balance-of-payments and debt crisis. In August 1981, the government suspended debt-service payments to commercial creditors; it defaulted, the first Latin American country to do so in the 1980s debt crisis. Output contracted, unemployment rose, and inflation reached roughly 90 percent in 1982.
 
 Recovery required difficult choices. Working with the IMF, the World Bank, and bilateral donors, Costa Rica pursued stabilization, trade liberalization, and export promotion. The debate was not just how to restore economic growth. It was how to adapt the economy without abandoning the public institutions that distinguished the country.
 
-The World Bank's lending reflected the moment. The 1983 Export Development Loan supported trade and export reforms. Structural Adjustment Loans I and II followed in 1985 and 1988. Together, these three policy-based operations accounted for about 70 percent of IBRD commitments approved during the decade. The portfolio also included more conventional projects in roads, water, petroleum, and institutional development.
+The World Bank's lending reflected the moment. The 1983 Export Development Loan supported trade and export reforms, a foreign-exchange fund at a time when the Central Bank had virtually run out of U.S. dollars. Structural Adjustment Loans I and II followed in 1985 and 1988, focused on trade liberalization (lowering tariffs and export taxes), privatizing state-owned industrial enterprises, financial-sector reform, reducing agricultural subsidies, and a near-freeze on the public sector. Together, these three policy-based operations accounted for about 70 percent of IBRD commitments approved during the decade. The portfolio also included more conventional projects in roads, water, petroleum, and institutional development.
 
-The result was not a wholesale replacement of Costa Rica's development model. The economy became more open and market-oriented, but public universities, health care, and social insurance remained important parts of national life. Reform changed the model; it did not erase it.
+The reforms fundamentally changed Costa Rica's economic model, opening it to trade and investment and reducing the state's direct role in parts of the economy. But they did not displace the public universities, social insurance, and health institutions that remained central to the country's development model. Costa Rica adapted its institutions to a changing economy without abandoning the social commitments that distinguished it.
 
 ```{r #fig-1980s}
 #| fig-cap: "The 1980s lending portfolio, highlighting the Export Development Loan and Structural Adjustment Loans I and II."
 knitr::include_graphics(here("figures", "fig1_timeline_1980s.png"))
 ```
 
-## The 1990s: a loan that never happened
+## The 1990s: protest, a new administration, and a loan that never happened
 
-The 1993 approval of Structural Adjustment Loan III seemed to signal a continuation of the previous decade's reforms. The IBRD approved $100 million, but the loan never became effective. After the 1994 election, the incoming administration did not meet the conditions required to bring it into operation. The loan was cancelled in March 1995, without a disbursement.
+The 1993 approval of Structural Adjustment Loan III (SAL III) seemed to signal a continuation of the previous decade's reforms. SAL III meant to push privatization and deregulation further, targeting state monopolies in telecommunications, insurance, and energy, with civil-service cuts and pension reforms. 
 
-It is a small episode with a larger lesson. The Bank could negotiate conditions and approve financing, but it could not make domestic political decisions for Costa Rica. A change of government was enough to stop an operation that had already passed through the Bank's approval process.
+The IBRD approved $100 million, but the loan never became effective. Public protests erupted in response to the proposed reforms. Union strikes and legislative gridlock ensued. Lawmakers refused to meet the conditions required for the loan to proceed. After the 1994 election, the incoming president sought to renogotiate the terms with the World Bank. Ultimately, the loan was never declared effective and was formally terminated in March 1995 without a dollar being disbursed.
 
-The distinction matters throughout this history: an approved loan is not necessarily a loan delivered. In this case, the relationship reached the point of agreement on paper, but not implementation.
+It is one episode within a larger story. The World Bank was facing global criticism for its rigid, one-size-fits-all approach to governance, and running into local backlash like that in Costa Rica. The experience in Costa Rica exemplified the limits of externally imposed reforms and the importance of domestic political dynamics. The Bank could negotiate conditions and approve financing, but it could not make domestic political decisions for Costa Rica. A change of government was enough to stop an operation that had already passed through the Bank's approval process.
+
+The Bank would go on to overhaul how it lent money in the late 1990s and 2000s. It moved away from away from top-down conditionality towards Poverty Reduction Strategy Papers (PRSPs), emphasizing "country ownership" and participatory development planning; countries were supposed to write their own reform plans. Structural adjustment was formally retired in 2004 in favor of Development Policy Loans (DPLs), which had fewer conditions tied to a country's own development strategy, alongside strengthened social and environmental safeguards. 
 
 ```{r #fig-1990s}
 #| fig-cap: "The 1990s portfolio, including the approval and subsequent cancellation of Structural Adjustment Loan III."
@@ -84,32 +76,38 @@ knitr::include_graphics(here("figures", "fig1_timeline_1990s.png"))
 
 ## The 1990s and 2000s: a changing economy, shared environmental priorities
 
-While the SAL III proposal stalled, Costa Rica's economy was moving in other directions. The country attracted major foreign investment, including Intel's 1996 decision to establish operations there. Over time, medical devices and business services joined more traditional exports. Tourism grew into another important source of employment and foreign exchange.
+While SAL III was going down in political defeat, Costa Rica's economy was moving in other directions, independent of the World Bank's agenda. With the 1980s debt crisis fading in memory, the country started attracting major foreign investment, including Intel's 1996 decision to establish operations there. Over time, medical devices and business services joined more traditional exports. Tourism grew into another important source of employment and foreign exchange.
 
-This was not a transformation directed by the World Bank. It reflected Costa Rica's own choices and its changing place in the global economy. But the Bank's engagement increasingly touched areas beyond the structural adjustment agenda of the 1980s.
+Costa Rica shifted its relationship with the World Bank during this period. Moving decisively away from sweeping macroeconomic loans for most of these two decades, the country focused instead on targeted investments and sector-specific support. Instead of broad-budget support, the country borrowed for specific institutional and environmental upgrades in areas like basic education, health sector modernization, and water/sanitation.
 
-Environmental policy offers a particularly clear example. Costa Rica established its national Payments for Environmental Services program in 1997, compensating landowners for maintaining forests and the ecosystem services they provide. In 2000, the World Bank approved the Ecomarkets project to support the initiative.
+Environmental policy deserves special attention. Costa Rica established its pioneering national Payments for Environmental Services program in 1997, compensating landowners for maintaining forests and the ecosystem services they provide. In 2000, the World Bank approved the Ecomarkets project to support the initiative, an innovative approach to linking environmental conservation with market mechanisms. It covered initial investments in institutional capacity, monitoring systems, and financial mechanisms to ensure the program's sustainability.
 
 The distinction is important: the Bank did not introduce forest conservation to Costa Rica. The country had already developed the policy. The project helped strengthen the institutions and financing behind it. Here, national ambition and international support aligned.
 
-Policy-based lending also returned. A $65 million catastrophe deferred drawdown option in 2008 provided contingent financing for disasters. In 2009, the Bank approved a $500 million Development Policy Loan focused on public finance and competitiveness during the global financial crisis. The instrument that had dominated the 1980s had not disappeared; it had returned under different circumstances and for different purposes.
+When Costa Rica returned to broad-based lending at the end of this period, it didn't take a traditional reform loan. It broke new ground in 2008 by becoming the first country in the world to sign a DPL with a $65 million Catastrophe Deferred Drawdown Option (Cat DDO). It provided a pre-approved emergency line of credit based on disaster-risk management policies, using it the following year when the 6.2 magnitude Cinchona earthquake struck the country.^[[World Bank, "Costa Rica Catastrophe Deferred Drawdown Option (Cat DDO): providing countries with rapid access to funds after a natural disaster".](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/927341468191352762)] It pulled on it again in 2010 for Tropical Storm Nicole and in 2016 for Hurricane Otto. ^[[World Bank, "Costa Rica – Catastrophe Deferred Drawdown Option (CAT DDO): Implementation Completion and Results Report (Report No. ICR00004369)", 2018.](https://documents1.worldbank.org/curated/en/503301541437599160/pdf/icr00004369-11022018-636769656625231038.pdf)]
 
-MIGA was active in the private sector as well. In FY2008, it recorded $158.5 million in gross guarantee exposure for the Autopistas del Sol toll-road concession. This was not a government loan. It was a guarantee against specified political risks, supporting private investment in transport infrastructure.
+The global financial crisis brought the World Bank back at a massive scale. Satisfied with the Cat DDO experience, Costa Rica returned to the Bank for a broad safety net when the crisis hit. In 2009, the Bank approved a $500 million Public Finance and Competitiveness DPL with a Deferred Drawdown Option (DDO). This was a standby credit line, preapproved funds if needed during the crisis. It backed Costa Rica's domestic agenda: a cash transfer program to keep poor students in secondary school, improved tax administration, and setting up regulators to new insurance and telecommunications markets. The DDO feature ensured that funds could be quickly accessed if the crisis worsened, providing a financial safety net without immediate disbursement. Costa Rica did not ultimately need to draw on the funds, using it as a confidence-boosting financial buffer. In August/September 2010, after the worst of the crisis had passed, Costa Rica drew down the entire $500 million to pay off more expensive debt.^[[Independent Evaluation Group, "Costa Rica – Country Partnership Strategy: CAS Completion Report – IEG Review (Report No. 45138-CR)", 2011.](https://ieg.worldbankgroup.org/sites/default/files/Data/reports/Costa_Rica_CPSCR_Review.pdf)]
+
+The instrument that had dominated the 1980s had disappeared; its cousin had returned under different circumstances and for different purposes. However, this was Costa Rica's last DPL for 11 years, until COVID struck in 2020.
+
+MIGA's involvement in the private sector happened at this time as well, for the roughly ten projects it had in-country. These were not government loans. They were private-sector guarantees against specified political risks (i.e., insurance against nationalization, civil unrest, etc.). Its earliest deals insured foreign investors entering newly opened sectors like private hydroelectirc power and early tourism resort developments. In FY2008, it provided $158.5 million in gross guarantee exposure for the Autopistas del Sol toll-road concession, winning an industry award for a public-private partnership.^[[Globalvía receives award for international highway financing project](https://www.fcc.es/en/w/globalvia-galardonada-por-un-proyecto-internacional-de-financiacion-de-autopistas)]^[[Autopistas del Sol S.A.](https://www.miga.org/project/autopistas-del-sol-sa)] It was also the last MIGA project in Costa Rica. Nearly three decades after _la crisis_, Costa Rica's established reputation for political stability and rule of law meant foreign investors rarely needed political-risk insurance anymore.
 
 ```{r #fig-2000s}
 #| fig-cap: "The 2000s portfolio, highlighting Ecomarkets and the return of large policy-based lending."
 knitr::include_graphics(here("figures", "fig1_timeline_2000s.png"))
 ```
 
-## The 2010s: investing in public institutions
+## The 2010s: investing in human capital and public institutions
 
-The 2010s were quiet in project count but not in financial scale. The IBRD approved just two operations, totaling $620 million. Both supported major public institutions.
+The 2010s were quiet in project count but not in financial scale. As Costa Rica solidified its status as a stable upper-middle-income country, its engagement with the World Bank continued to evolove towards targeted, high-value investments in public institutions, infrastructure, and technical advice. Besides finishing the 2008's Cat DDO, the IBRD approved just two operations, massive Investment Project Financing (IPFs) loans totaling $620 million.
 
-The 2012 Higher Education Improvement Project provided $200 million to strengthen Costa Rica's public university system. In 2016, the Bank approved $420 million for Strengthening Universal Health Insurance, supporting the Caja Costarricense del Seguro Social, the institution responsible for public health insurance.
+The 2012 Higher Education Improvement Project provided $200 million to strengthen Costa Rica's public university system, with the goal of expanding student enrollment and program accreditation, and boosting science, technology and R&D capacity so Costa Rica could continue attracting high-tech foreign investment.^[[World Bank, "Costa Rica –  Higher Education Improvement Project: Implementation Completion and Results Report (Report No. ICR00002634)", 2020.](https://documents1.worldbank.org/curated/en/906911593403033839/pdf/Costa-Rica-Higher-Education-Improvement-Project.pdf)] In 2016, the Bank approved $420 million for Strengthening Universal Health Insurance, a results-driven approach to modernizing the public health sector, focused on concrete goals like increasing outpatient surgery, improving colon cancer screening and diabetes management, increasing digital health records, boosting patient satisfaction, integrating health networks, and ensuring financial sustainability.^[[Independent Evaluation Group, "Costa Rica – Strengthening Universal Health Insurance: Implementation Completion Report (Report No. ICRR0024324)", 2025.](https://documents1.worldbank.org/curated/en/099031225191542181/pdf/P148435-853264a7-3901-4d67-b997-4b163004a470.pdf)]
 
-These were not small technical interventions. They were large investments in institutions at the heart of Costa Rica's social model. The health operation was the largest IBRD investment project in the 45-year record.
+These were not small technical interventions. They were massive investments in institutions at the heart of Costa Rica's social model. The health operation was the largest IBRD investment project in the 45-year record.
 
-The IFC was active through a different channel. Its $100 million own-account investment in the Reventazón hydropower project supported a major private-sector energy development. The contrast is revealing: while IBRD financed public institutions, IFC invested in a private infrastructure asset. Both were part of the Group's engagement, but they operated through different relationships with the country.
+While the IBRD was focused on public universities and healthcare, the IFC was active through a different channel. It partnered with private banks to finance energy-efficient buildings, small-scale renewables, and carbon-neutral business initiatives. It expanded finacing for small and medium enterprises, especially woman-owned enterprises. Its $100 million own-account investment in the Reventazón hydropower project supported a major private-sector energy development. The contrast is revealing: while IBRD financed public institutions, IFC invested in a private infrastructure asset. Both were part of the Group's engagement, but they operated through different relationships with the country.
+
+Behind these successes, however, a new crisis was brewing: mounting fiscal deficits and rising public debt.^[[Oviedo, Ana Maria, Susana M. Sanchez, Kathy A. Lindert, and J. Humberto Lopez, "Costa Rica’s Development: From Good to Better – Systematic Country Diagnostic", World Bank, 2015.](https://documents1.worldbank.org/curated/en/215521468196163103/pdf/96280-REVISED-PUBLIC-CRI-SCD-ebook.pdf)] The Costa Rican constitution requires approval by a legislative supermajority (two-thirds) for any external sovereign debt^[[Article 121, subsection 15 of Costa Rica's Constitution](https://conamaj.poder-judicial.go.cr/images/pdf/026.pdf)]. Consequently, most of the debt is internal, to its own banking sector, which ends up costing more than foreign or multilateral borrowing. Amidst accusations of austerity and a massive three-month public sector strike, the legislature finally approved a sweeping tax and fiscal overhaul in late 2018 that angered the public but satisfied international lenders and credit rating agencies.
 
 ```{r #fig-2010s}
 #| fig-cap: "The 2010s portfolio, highlighting the Higher Education Improvement and Universal Health Insurance projects."
@@ -118,15 +116,19 @@ knitr::include_graphics(here("figures", "fig1_timeline_2010s.png"))
 
 ## The 2020s: fiscal pressure, climate ambition, and recovery
 
-The 2020–2025 period accounts for nearly 58 percent of all IBRD principal approved during the study period. Twelve projects brought approximately $2.66 billion in commitments, making this the most concentrated period in the record.
+The COVID shock and Costa Rica's formal elevation to OECD membership in 2021 and High-Income Country status (2025) again transformed the role of the World Bank, to a crisis financier, green-growth partner, and peer-level knowledge collaborator. The 2020–2025 period accounts for nearly 58 percent of all IBRD principal approved during the study period. Twelve projects brought approximately $2.66 billion in commitments, making this the most concentrated period in the record.
 
-The scale reflected a convergence of pressures and priorities. Costa Rica had faced a fiscal crisis in 2017 and adopted a contested tax reform in 2018. In 2019, it launched its National Decarbonization Plan, setting an ambition to reach net-zero emissions by 2050. The pandemic then disrupted economic activity and public finances.
+The scale reflected a convergence of pressures and priorities. Costa Rica had faced a fiscal crisis in 2017 and adopted a contested tax reform in 2018. In 2019, it launched its National Decarbonization Plan, setting an ambition to reach net-zero emissions by 2050. The pandemic then disrupted economic activity and public finances. With COVID shutting down one of Costa Rica's primary economic engines, global tourism, and reducing government revenue, the country turned back to the World Bank for support.
 
-The Bank's response included three large Fiscal and Decarbonization Management Development Policy Loans: $300 million in 2020, $300 million in 2021, and $500 million in 2023. A further $160 million disaster-risk policy loan provided contingent financing. These operations linked budget support to policy commitments; they were not direct investments in green infrastructure.
+The Bank's response included three large Fiscal and Decarbonization Management DPLs: $300 million in 2020, $300 million in 2021, and $500 million in 2023. Rather than enforcing austerity alone (Costa Rica's 2018 tax reform and fiscal cap rule), these loans supported a broad three-pronged agenda to promote long-term fiscal stability, protect and support people's jobs and income while helping small and medium enterprises, and implement climate-related policy measures like zero-emission transportation incentives and green recovery measures. It smoothed out the exogenous shocks of COVID and the Ukraine war while planning for the future.
 
-The sequence also matters. Costa Rica announced its decarbonization ambition before the Bank's fiscal and decarbonization lending series began. The Bank was responding to and incorporating a national policy direction, not introducing it.
+The sequence matters. Costa Rica announced its decarbonization ambition before the Bank's fiscal and decarbonization lending series began. The Bank was responding to and incorporating a national policy direction, not introducing it.
 
-Investment financing continued alongside the policy loans. Projects in education, agriculture, disaster resilience, territorial development, fisheries, and social risk management show that the relationship did not narrow to fiscal reform or climate policy. The 2020s combined a large policy-based lending program with a varied investment portfolio.
+Further in its role as a crisis lender, the Bank provided contingent financing through a second $160 million Cat DDO, which provided standby credit in the event of natural disasters and public health emergencies. And Costa Rica took on a Social Risk Management DPL DDO in 2024 to modernize the social assistance system and shield low-income households from economic shocks.
+
+Investment financing continued alongside the policy loans. Projects in education, agriculture, fisheries, government digitalization, and climate-resilient transport infrastructure show that the relationship did not narrow to fiscal reform or climate policy. And IFC continued to engage through private-sector investments in climate and medtech MSMEs and WOEs, complementing the IBRD's public-sector focus. The 2020s combined a large policy-based lending program with a varied investment portfolio. 
+
+At the midpoint of the decade, Costa Rica reached High-Income Country status while still relying on substantial multilateral financing for fiscal stability, social protection, and climate policy.
 
 ```{r #fig-2020s}
 #| fig-cap: "The 2020–2025 portfolio, highlighting the Fiscal and Decarbonization Management Development Policy Loans."
@@ -135,7 +137,7 @@ knitr::include_graphics(here("figures", "fig1_timeline_2020s.png"))
 
 ## A changing country, not a lending outcome
 
-Over these same decades, Costa Rica's economy and society changed substantially. Real GDP per capita more than doubled between 1980 and 2024. Life expectancy rose from about 73 to 81 years. Inequality, however, did not follow the same upward trajectory as income: it worsened into the early 2000s before declining in more recent years.
+Over these same decades, Costa Rica's economy and society changed substantially. Real GDP per capita more than doubled between 1980 and 2024. Life expectancy rose from about 73 to 81 years. Inequality, however, did not follow the same upward trajectory as income: it worsened into the early 2000s and remained stagnant before finally declining in the 2020s.
 
 Foreign investment provides another measure of the country's changing economic position. Net FDI inflows rose from roughly 1–3 percent of GDP in the 1980s and early 1990s to more than 8 percent in 2007. They remained generally lower through the 2010s, fell during the pandemic, and rebounded in 2022. The pattern reflects Costa Rica's deeper integration into international production and investment networks.
 
@@ -152,7 +154,7 @@ The World Bank changed during these 45 years, just as Costa Rica did. The Bank's
 
 Nor did the Bank simply lead and Costa Rica follow. The country entered the period with a well-established social model, made its own decisions about economic reform, developed its conservation policies, and set its own climate ambitions. The Bank sometimes supported those priorities, sometimes sought to influence policy, and sometimes approved operations that domestic politics never allowed to proceed.
 
-By 2025, Costa Rica had reached high-income status, but the questions facing the country had not disappeared. Fiscal constraints, inequality, climate risk, and the challenge of sustaining broad-based public services remained. Its relationship with the World Bank had changed from that of a country confronting a debt crisis to one negotiating the terms of development finance at a much higher level of income.
+By 2025, Costa Rica had reached high-income status, but the questions facing the country had not disappeared. Fiscal constraints, inequality, climate risk, and the challenge of sustaining broad-based public services remained. Its relationship with the World Bank had changed from that of a country confronting a debt crisis to one negotiating the terms of development finance at a much higher level of income. Rather than basic budget dependency, Costa Rica was now treating the World Bank as a source of technical expertise, institutional modernization, and global climate finance.
 
 That is the central story: not a country transformed by a lender, or a lender guiding a country along a predetermined path, but two institutions changing over time and repeatedly negotiating what development should look like.
 

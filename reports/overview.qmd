@@ -4,6 +4,13 @@ subtitle: "A 45-year story of development, changing priorities, and an evolving 
 author: "Bryan Johns"
 date: "November 2026"
 date-format: "MMMM YYYY"
+format:
+  html:
+    include-before-body:
+      text: |
+        <div style="text-align: center; margin-bottom: 1.5rem; border-radius: 8px; overflow: hidden;">
+          <img src="images/Tico-nomics.png" alt="Costa Rican valley city beneath a volcano with a Costa Rican flag, overlaid with an upward bar chart and text: 'Tico-nomics: Development, Finance, and Costa Rica's Economic Journey.'" style="max-width: 100%; height: auto;">
+        </div>
 ---
 
 ```{r setup}

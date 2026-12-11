@@ -15,7 +15,7 @@ website:
   title: "Tico-nomics"
   description: "The World Bank Group in Costa Rica: Development Finance, Shifting Priorities, and 45 Years of an Evolving Relationship"
   site-url: "https://johbry17.github.io/Tico-nomics/"
-  favicon: images/landmark-solid.ico
+  favicon: reports/images/landmark-solid.ico
   open-graph: true
   twitter-card: true
   back-to-top-navigation: true

@@ -1,0 +1,4 @@
+# Set open graph image for all reports,
+# otherwise quarto selects an image from each report's content
+image: "images/open_graph_tico-nomics.png"
+image-alt: "Costa Rican valley city beneath a volcano with a Costa Rican flag, overlaid with an upward bar chart and text: 'Tico-nomics: Development, Finance, and Costa Rica's Economic Journey.'"

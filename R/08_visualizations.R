@@ -110,7 +110,7 @@ for (render_mode in c("light", "dark")) {
     ) +
     labs(
       title = "IBRD Lending to Costa Rica, 1980–2025",
-      subtitle = "Annual approved original principal — nominal and inflation-adjusted to 2025 USD",
+      subtitle = "Annual approved original principal — the relationship was episodic, not steady",
       x = "Year of board approval",
       y = "Commitments (US$ millions)",
       caption = caption_wb(
@@ -271,8 +271,8 @@ for (render_mode in c("light", "dark")) {
     1980,
     1989,
     c(1983, 1985, 1988),
-    "1980s: The debt crisis and structural adjustment",
-    "Policy-based lending dominated the decade's approved principal.",
+    "1980s: Crisis and structural adjustment",
+    "Three policy-based loans provided about 70 percent of the decade's approved principal.",
     timeline_1980s,
     "fig1_timeline_1980s"
   )
@@ -291,8 +291,8 @@ for (render_mode in c("light", "dark")) {
     1990,
     1999,
     1993,
-    "1990s: The end of structural adjustment",
-    "The final structural adjustment loan was approved but never became effective.",
+    "1990s: The loan that never happened",
+    "SAL III was approved, opposed, negotiated — and cancelled before disbursing a dollar.",
     timeline_1990s,
     "fig1_timeline_1990s"
   )
@@ -307,7 +307,7 @@ for (render_mode in c("light", "dark")) {
     hjust = c(0.5, 0.5, 1),
     label = c(
       "Ecomarkets\n2000 · $32.6M",
-      "Cat DDO\n2008 · $100M",
+      "Cat DDO\n2008 · $65M",
       "Public Finance and \nCompetitiveness DPL\n2009 · $500M"
     )
   )
@@ -315,8 +315,8 @@ for (render_mode in c("light", "dark")) {
     2000,
     2009,
     c(2000, 2008, 2009),
-    "2000s: Diversification and environmental finance",
-    "Conservation finance, disaster preparedness, and crisis-era budget support.",
+    "2000s: New purposes, new instruments",
+    "Conservation finance, standby disaster credit, and a large crisis-era policy loan.",
     timeline_2000s,
     "fig1_timeline_2000s"
   )
@@ -358,8 +358,8 @@ for (render_mode in c("light", "dark")) {
     2020,
     2025,
     c(2020, 2021, 2023),
-    "2020s: Fiscal reform and decarbonization",
-    "The highest concentration of lending in the 45-year record, alongside continued investment financing.",
+    "2020s: Fiscal consolidation and climate commitment",
+    "The most concentrated lending in the 45-year record, combining fiscal support with Costa Rica's decarbonization agenda.",
     timeline_2020s,
     "fig1_timeline_2020s"
   )
@@ -829,7 +829,7 @@ for (render_mode in c("light", "dark")) {
   fig6 <- (p6a / p6d / p6b / p6c) +
     plot_annotation(
       title = "Costa Rica's Development Trajectory, 1980–2025",
-      subtitle = "Context for the lending analysis — not evidence of causation.",
+      subtitle = "Four indicators across a 45-year transformation — context for the lending relationship, not evidence of its impact.",
       caption = caption_wdi(),
       theme = tico_theme(render_mode)
     )

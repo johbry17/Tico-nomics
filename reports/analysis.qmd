@@ -3,9 +3,9 @@ title: "Analysis"
 subtitle: "Evidence behind the story — full tables and charts"
 ---
 
-The World Bank Group's relationship with Costa Rica changed in scale, composition, and institutional form over 45 years. The evidence does not describe a straightforward progression from structural adjustment to investment to climate finance. Policy-based lending recurred across several decades; large investment operations appeared in concentrated bursts; and the available sector data provide only a partial view of the portfolio.
+The World Bank Group's relationship with Costa Rica changed in scale, composition, and institutional form over 45 years. The evidence does not describe a straightforward progression from structural adjustment to investment to climate finance. Policy-based lending recurred across several decades; large investment operations appeared in concentrated bursts; and the available sector data provide only a partial view of the portfolio. The figures document the financing relationship, not the country's development history in its entirety.
 
-This analysis examines those patterns alongside Costa Rica's economic trajectory. It distinguishes approved commitments from amounts ultimately retained or disbursed, and treats the IFC and MIGA portfolios separately from IBRD lending.
+This analysis examines those patterns alongside Costa Rica's economic trajectory. It distinguishes original approved commitments from net principal after cancellations, and treats the IFC and MIGA portfolios separately from IBRD lending.
 
 ## Three institutions, different roles
 
@@ -226,7 +226,9 @@ ibrd_period |>
     kable_styling(bootstrap_options = c("striped", "condensed"))
 ```
 
-The distinction between original and net principal matters particularly in the 1990s. Two approved operations, the $100 million Structural Adjustment Loan III and the $41 million Agriculture Sector Investment Project, were fully cancelled. Their original commitments appear in the approval record, but neither contributed to lending ultimately retained. The decade's original commitment total therefore overstates the financing that proceeded.
+Net principal reflects original principal less recorded cancellations; it is not a measure of amounts disbursed.
+
+This distinction matters particularly in the 1990s. Two approved operations—the $100 million Structural Adjustment Loan III and the $41 million Agriculture Sector Investment Project—were fully cancelled. SAL III never disbursed a dollar. Their original commitments appear in the approval record, but neither contributed to lending ultimately retained. The decade's original commitment total therefore overstates the financing that proceeded.
 
 The COVID-19 vaccine project also requires care in interpreting project counts. P178320 appears in the project catalogue, but its original principal is zero because the agreement was never signed. It belongs in the project record, not among funded commitments.
 
@@ -308,7 +310,7 @@ instr_period |>
     kable_styling(bootstrap_options = c("striped", "condensed"))
 ```
 
-The composition of policy-based lending changed across these periods. The 1980s operations included structural adjustment and export-oriented reforms. The 2009 operation was a large public-finance and competitiveness loan. The 2020s series focused on fiscal management and decarbonization. Grouping these operations makes the instrument pattern comparable, but does not imply that their policy objectives were identical.
+The composition of policy-based lending changed across these periods. The 1980s operations included structural adjustment and export-oriented reforms. The 2009 operation was a large public-finance and competitiveness loan with a deferred drawdown option Costa Rica ultimately used to refinance its domestic debt. The 2020s series focused on fiscal management and decarbonization. Grouping these operations makes the instrument pattern comparable, but does not imply that their policy objectives were identical.
 
 For this comparison, earlier structural adjustment and other policy-oriented loans are classified with development policy lending. This is an analytical grouping, not a claim that the Bank used the same formal instrument label throughout the period.
 
@@ -327,7 +329,7 @@ knitr::include_graphics(here("figures", "fig3_sector_composition.png"))
 
 ```{r tbl-sector}
 #| echo: false
-#| tbl-cap: "Sector group totals (allocated where sector percentages available)"
+#| tbl-cap: "Sector group totals (allocated where sector percentages available). Projects may appear in multiple sector groups, so project counts across rows are not additive."
 sec_totals |>
     mutate(
         alloc_principal = fmt_millions(alloc_principal),
@@ -336,7 +338,7 @@ sec_totals |>
     arrange(desc(as.numeric(gsub("[^0-9.]", "", alloc_principal)))) |>
     select(
         `Sector group` = sector_group,
-        Allocations = n_allocations,
+        `Sector allocations` = n_allocations,
         Projects = n_projects,
         `Allocated (nominal)` = alloc_principal,
         `Allocated (real 2025)` = alloc_real,
@@ -405,7 +407,7 @@ theme_pres |>
 IBRD lending took place alongside a substantial transformation in Costa Rica's economy. GDP per capita, measured in constant 2015 US dollars, increased from approximately $6,224 in 1980 to $15,053 in 2024. Life expectancy rose from 73 to 81 years over the same period. Foreign direct investment became a more prominent feature—rising from roughly 1–3% of GDP in the 1980s to more than 8% in 2007, then stabilizing around 4–6% through the following decade—reflecting Costa Rica's deeper integration into international investment and production networks. These long-run changes provide context for the lending relationship, but cannot be attributed to World Bank financing.
 
 ```{r #fig-development-trajectory}
-#| fig-cap: "Costa Rica's development trajectory over time. GDP per capita and life expectancy increased steadily. FDI growth signals global network integration. Gini fluctuated modestly."
+#| fig-cap: "Costa Rica's development trajectory over time. GDP per capita and life expectancy increased steadily. FDI inflows reflect deeper global network integration. Gini fluctuated modestly."
 knitr::include_graphics(here("figures", "fig6_development_trajectory.png"))
 ```
 
@@ -448,7 +450,7 @@ wdi |>
     kable_styling(bootstrap_options = c("striped", "condensed"))
 ```
 
-The broader development indicators resist a simple success narrative. GDP per capita and life expectancy rose over the period, while the Gini coefficient indicates that income inequality increased into the early 2000s before declining in more recent observations. The 2025 Gini observation is preliminary; life expectancy data extend only through 2024. These indicators describe different dimensions of development and should not be collapsed into a single measure of progress.
+The broader development indicators resist a simple success narrative. GDP per capita and life expectancy rose over the period, while the Gini coefficient indicates that income inequality increased into the early 2000s before declining in more recent observations. These indicators describe different dimensions of development and should not be collapsed into a single measure of progress.
 
 ---
 
@@ -527,7 +529,7 @@ The MIGA portfolio is small relative to the IBRD and IFC datasets and measures a
 
 The evidence points to an uneven relationship shaped by changing instruments and a small number of large operations. Policy-based lending recurred across decades rather than giving way permanently to investment financing. The 2010s stand out for two large investment projects and no development policy loans; the 2020–2025 period stands out for both its scale and its balanced mix of policy and investment operations.
 
-Costa Rica's growing integration with international investment forms part of this wider context, while IFC and MIGA disclosures show the Group's distinct private-sector and risk-guarantee roles. But the records do not support a single, unified measure of World Bank Group financing, nor do they establish that the Group caused the country's economic and social changes.
+Costa Rica's growing integration with international investment forms part of this wider context, while IFC and MIGA disclosures show the Group's distinct private-sector and risk-guarantee roles. But the records do not support a single, unified measure of World Bank Group financing, nor do they establish that the Group caused the country's economic and social changes. If anything, the financing record reflects changing priorities on both sides.
 
 The strongest conclusion is therefore about the changing character of the relationship, not a simple story of more lending or steadily shifting priorities. Its scale was concentrated, its instruments recurrent but differently applied, and its sectoral and thematic record incomplete.
 

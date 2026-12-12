@@ -47,7 +47,7 @@ The analysis is descriptive. It documents patterns in a 45-year lending and inve
 
 ## Key findings
 
-1. **Policy-based lending has repeatedly shaped the portfolio, but its prominence has varied considerably.** It accounted for approximately 70% of 1980s commitments, remained present in the 1990s and 2000s, disappeared entirely in the 2010s, and returned at scale in the 2020s. Six DPLs accounted for approximately 66% of 2020–2025 commitments, including three Fiscal and Decarbonization DPLs (2020–2023).
+1. **Policy-based lending recurred across the portfolio, but its prominence varied considerably.** It accounted for approximately 70% of 1980s commitments, remained present in the 1990s and 2000s, disappeared entirely in the 2010s, and returned at scale in the 2020s. Six DPLs accounted for approximately 66% of original nominal IBRD commitments in 2020–2025, including three Fiscal and Decarbonization DPLs approved between 2020 and 2023.
 
 2. **In real 2025 dollars, earlier lending was larger than nominal figures suggest.** The 1980s operations (~$294M nominal) represent roughly $772M in 2025 dollars. The 2009 $500M DPL was approximately $728M in real terms.
 
@@ -73,7 +73,7 @@ The study examines the World Bank Group's financing relationship with Costa Rica
 | Instrument analysis | Development policy financing and investment project financing |
 | Sector analysis | IBRD commitments with available sector allocation data |
 | Thematic analysis | Keyword-based examination of available IBRD project abstracts |
-| Economic context | GDP, GDP growth, income inequality, and life expectancy |
+| Economic context | GDP, GDP growth, FDI, income inequality, and life expectancy |
 
 The analysis combines descriptive financial trends, instrument and sector classifications, and qualitative examination of project documentation. Inflation-adjusted values use the US GDP deflator to express historical commitments in constant 2025 dollars.
 

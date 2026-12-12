@@ -5,7 +5,7 @@ subtitle: "Sources, variables, coverage, and definitions"
 
 This study examines World Bank development finance in Costa Rica from 1980 through 2025. It combines project records, loan-level financial data, private-sector investment disclosures, political risk guarantees, and national development indicators. The sources differ in coverage, reporting dates, and financial definitions; their values are not directly interchangeable.
 
-Original files are stored in `data/raw/`. Source preparation and reconciliation are handled by scripts in `src/`; processed datasets are stored in `data/processed/` and `data/derived/`.
+Original files are stored in `data/raw/`. Source preparation and reconciliation are handled by scripts in `R/`; processed datasets are stored in `data/processed/` and `data/derived/`.
 
 ## Sources
 
@@ -16,7 +16,7 @@ Original files are stored in `data/raw/`. Source preparation and reconciliation 
 | **World Bank Projects API V2/V3** | Project metadata, sector allocations, abstracts, and date corroboration | 72 V2 records | Supplementary source. API coverage is incomplete relative to the project catalogue and loan statement. V3 was used to corroborate missing approval dates. |
 | **IFC Project Disclosures** | Private-sector project descriptions, sectors, dates, and approved own-account investment | 40 disclosure records; 30 projects | Investment dates are generally projected rather than actual approval dates. |
 | **MIGA Project Disclosures** | Guarantee project details and gross exposure | 12 records; 10 projects | Gross exposure is maximum guarantee liability, not a loan or investment amount. |
-| **World Bank, World Development Indicators** | GDP per capita, GDP growth, Gini, life expectancy, FDI, and government debt | Costa Rica, generally 1980–2025 | National development context; individual indicators have different observation coverage. |
+| **World Bank, World Development Indicators** | GDP per capita, GDP growth, Gini, life expectancy, and FDI | Costa Rica, generally 1980–2025 | National development context; individual indicators have different observation coverage. |
 | **World Bank GDP deflator** | U.S. GDP deflator | United States, 1970–2025 | Used to express IBRD commitments in approximate 2025 dollars. |
 
 ## Financial measures
@@ -76,13 +76,6 @@ The study does not cover bilateral assistance, IMF or IDB financing, domestic bo
 - [MIGA Projects](https://www.miga.org/projects?f%5B%5D=host_country%3A1882)
 - [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators)
 - [U.S. GDP deflator](https://data.worldbank.org/indicator/NY.GDP.DEFL.ZS)
-
-<!-- - [World Bank Projects & Operations](https://projects.worldbank.org/en/projects-operations/projects-list)
-- [World Bank Finances](https://finances.worldbank.org/)
-- [IFC Project Disclosures](https://disclosures.ifc.org/project-detail)
-- [MIGA Projects](https://www.miga.org/projects)
-- [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators)
-- [U.S. GDP deflator](https://data.worldbank.org/indicator/NY.GDP.DEFL.ZS) -->
 
 ---
 

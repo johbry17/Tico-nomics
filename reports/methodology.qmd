@@ -105,4 +105,10 @@ Shared formatting, classification, and export functions are maintained in `funct
 
 ---
 
-*The [Overview](overview.qmd) presents the central narrative, and [Analysis](analysis.qmd) presents the resulting evidence and findings. Consult [Data](data-dictionary.qmd) for source documentation, coverage, and variable definitions.*
+**Explore the research**
+
+This page documents the research design and analytical decisions behind the project. The other sections present the findings, underlying data, and broader narrative.
+
+- **[Overview](overview.qmd)** — Introduction to the study and its central narrative.
+- **[Analysis](analysis.qmd)** — Findings and evidence drawn from the underlying data.
+- **[Data](data-dictionary.qmd)** — Source documentation, coverage, financial measures, and variable definitions.

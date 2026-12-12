@@ -535,7 +535,17 @@ The strongest conclusion is therefore about the changing character of the relati
 
 ---
 
-## Appendix
+**Explore the research**
+
+The analysis presents the findings drawn from the underlying data. The other sections provide the broader narrative, source documentation, and methodological detail.
+
+- **[Overview](overview.qmd)** — Return to the central narrative and principal findings.
+- **[Data](data-dictionary.qmd)** — Source documentation, coverage, financial measures, and indicator definitions.
+- **[Methods](methodology.qmd)** — Project reconciliation, calculations, classifications, and analytical decisions.
+
+---
+
+## Appendix: Complete Project Records and Reference Tables
 
 ### All in-scope IBRD projects
 
@@ -599,7 +609,7 @@ withTags({
 })
 ```
 
-### Top 30 most frequent words in IBRD project abstracts {#top-30-words}
+### Most frequent words in IBRD project abstracts {#top-30-words}
 
 ```{r tbl-abstract-words}
 #| echo: false
@@ -731,7 +741,3 @@ withTags({
 ```
 
 > MIGA uses **fiscal years** (July–June). FY2008 = July 2007 – June 2008. Gross exposure represents the maximum MIGA liability under issued guarantee contracts — not capital transferred to Costa Rica.
-
----
-
-*Return to the [Overview](overview.qmd) for the central narrative and principal findings. [Data](data-dictionary.qmd) documents the underlying sources, coverage, financial measures, and indicators; [Methods](methodology.qmd) explains project reconciliation, calculations, classifications, and analytical decisions.*

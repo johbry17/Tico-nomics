@@ -160,4 +160,10 @@ The central story is not a country transformed by a lender, or a lender reshapin
 
 ---
 
-*Read the [Analysis](analysis.qmd) for the supporting evidence and findings, [Data](data-dictionary.qmd) for source documentation, coverage, and variable definitions, and [Methods](methodology.qmd) for research design, processing decisions, and analytical limitations.*
+**Explore the research**
+
+This study is presented in four parts. The Overview introduces the research and its central narrative; the accompanying pages provide the supporting analysis, source documentation, and methodology.
+
+- **[Analysis](analysis.qmd)** — Detailed findings, supporting evidence, visualizations, and interpretation.
+- **[Data](data-dictionary.qmd)** — Source documentation, data coverage, financial measures, and variable definitions.
+- **[Methods](methodology.qmd)** — Research design, project reconciliation, processing decisions, calculations, and analytical limitations.

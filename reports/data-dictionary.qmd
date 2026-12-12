@@ -79,4 +79,10 @@ The study does not cover bilateral assistance, IMF or IDB financing, domestic bo
 
 ---
 
-*The [Overview](overview.qmd) introduces the study and its central narrative. [Analysis](analysis.qmd) presents the findings drawn from these sources, while [Methods](methodology.qmd) explains how the records were reconciled, processed, and analyzed.*
+**Explore the research**
+
+This page documents the sources and indicators underlying the research. The accompanying sections explain what the data reveal and how the analysis was conducted.
+
+- **[Overview](overview.qmd)** — Introduction to the study, its central narrative, and principal findings.
+- **[Analysis](analysis.qmd)** — Findings, supporting evidence, visualizations, and interpretation.
+- **[Methods](methodology.qmd)** — Research design, data processing, project reconciliation, and analytical limitations.

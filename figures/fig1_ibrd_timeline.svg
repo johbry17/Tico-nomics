@@ -173,17 +173,17 @@
 <text x='761.96' y='408.05' text-anchor='middle' style='font-size: 9.35px;fill: #6B6B6B; font-family: "Arial";' textLength='20.79px' lengthAdjust='spacingAndGlyphs'>2025</text>
 <text x='419.08' y='426.55' text-anchor='middle' style='font-size: 10.45px;fill: #2D2D2D; font-family: "Arial";' textLength='105.22px' lengthAdjust='spacingAndGlyphs'>Year of board approval</text>
 <text transform='translate(16.54,244.49) rotate(-90)' text-anchor='middle' style='font-size: 10.45px;fill: #2D2D2D; font-family: "Arial";' textLength='132.24px' lengthAdjust='spacingAndGlyphs'>Commitments (US$ millions)</text>
-<rect x='62.11' y='56.34' width='226.33' height='28.24' style='stroke-width: 1.07; stroke: none; fill: #F7F5F2;' />
+<rect x='62.11' y='56.34' width='284.00' height='28.24' style='stroke-width: 1.07; stroke: none; fill: #F7F5F2;' />
 <text x='67.59' y='74.00' style='font-size: 9.90px; font-weight: bold;fill: #2D2D2D; font-family: "Arial";' textLength='37.36px' lengthAdjust='spacingAndGlyphs'>Amount</text>
 <rect x='110.43' y='61.82' width='17.28' height='17.28' style='stroke-width: 1.07; stroke: none; fill: #F7F5F2;' />
 <rect x='111.14' y='62.53' width='15.86' height='15.86' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #1A6B72; fill-opacity: 0.90;' />
 <rect x='195.26' y='61.82' width='17.28' height='17.28' style='stroke-width: 1.07; stroke: none; fill: #F7F5F2;' />
 <rect x='195.97' y='62.53' width='15.86' height='15.86' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C9A96E; fill-opacity: 0.40;' />
 <text x='133.19' y='73.80' style='font-size: 9.35px;fill: #6B6B6B; font-family: "Arial";' textLength='56.60px' lengthAdjust='spacingAndGlyphs'>Nominal USD</text>
-<text x='218.02' y='73.80' style='font-size: 9.35px;fill: #6B6B6B; font-family: "Arial";' textLength='64.94px' lengthAdjust='spacingAndGlyphs'>Real 2025 USD</text>
+<text x='218.02' y='73.80' style='font-size: 9.35px;fill: #6B6B6B; font-family: "Arial";' textLength='122.60px' lengthAdjust='spacingAndGlyphs'>2025 USD (inflation-adjusted)</text>
 <text x='7.97' y='39.18' style='font-size: 11.55px;fill: #6B6B6B; font-family: "Arial";' textLength='399.30px' lengthAdjust='spacingAndGlyphs'>Annual approved original principal — the relationship was episodic, not steady</text>
 <text x='7.97' y='24.15' style='font-size: 14.85px; font-weight: bold;fill: #2D2D2D; font-family: "Arial";' textLength='279.75px' lengthAdjust='spacingAndGlyphs'>IBRD Lending to Costa Rica, 1980–2025</text>
 <text x='7.97' y='445.01' style='font-size: 9.02px;fill: #909090; font-family: "Arial";' textLength='659.38px' lengthAdjust='spacingAndGlyphs'>Source: World Bank Projects &amp; Operations List; IBRD Statement of Loans and Guarantees (DS00047, snapshot 09/30/2026). Nominal = original principal at approval.</text>
-<text x='7.97' y='459.08' style='font-size: 9.02px;fill: #909090; font-family: "Arial";' textLength='306.62px' lengthAdjust='spacingAndGlyphs'>Real = adjusted using US GDP deflator (NY.GDP.DEFL.ZS, base 2020=100).</text>
+<text x='7.97' y='459.08' style='font-size: 9.02px;fill: #909090; font-family: "Arial";' textLength='432.87px' lengthAdjust='spacingAndGlyphs'>Inflation-adjusted = expressed in 2025 USD using the US GDP deflator (NY.GDP.DEFL.ZS, base 2020=100).</text>
 </g>
 </svg>

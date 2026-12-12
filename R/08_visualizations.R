@@ -83,9 +83,9 @@ for (render_mode in c("light", "dark")) {
   cat("Rendering Fig 1 — IBRD timeline...\n")
 
   fig1 <- ggplot(ibrd_annual, aes(x = approval_year)) +
-    # Real 2025 USD (lighter fill)
+    # 2025 USD (inflation-adjusted) (lighter fill)
     geom_col(
-      aes(y = real_principal / 1e6, fill = "Real 2025 USD"),
+      aes(y = real_principal / 1e6, fill = "2025 USD (inflation-adjusted)"),
       width = 0.85,
       alpha = 0.4
     ) +
@@ -96,7 +96,8 @@ for (render_mode in c("light", "dark")) {
       alpha = 0.9
     ) +
     scale_fill_manual(
-      values = c("Nominal USD" = P$teal, "Real 2025 USD" = P$tan),
+      values = c("Nominal USD" = P$teal, "2025 USD (inflation-adjusted)" = P$tan),
+      breaks = c("Nominal USD", "2025 USD (inflation-adjusted)"),
       name = "Amount",
       guide = guide_legend(override.aes = list(alpha = c(0.9, 0.4)))
     ) +
@@ -114,7 +115,7 @@ for (render_mode in c("light", "dark")) {
       x = "Year of board approval",
       y = "Commitments (US$ millions)",
       caption = caption_wb(
-        "Nominal = original principal at approval. Real = adjusted using US GDP deflator (NY.GDP.DEFL.ZS, base 2020=100)."
+        "Nominal = original principal at approval. Inflation-adjusted = expressed in 2025 USD using the US GDP deflator (NY.GDP.DEFL.ZS, base 2020=100)."
       )
     ) +
     tico_theme(render_mode) +
@@ -155,7 +156,7 @@ for (render_mode in c("light", "dark")) {
         alpha = 0.55
       ) +
       geom_col(
-        aes(y = real_m, fill = "Real 2025 USD"),
+        aes(y = real_m, fill = "2025 USD (inflation-adjusted)"),
         width = 0.85,
         alpha = 0.4
       ) +
@@ -171,9 +172,9 @@ for (render_mode in c("light", "dark")) {
         values = c(
           "Nominal USD" = P$teal,
           "Other nominal" = if (render_mode == "dark") "#A8B09F" else "#c8c6c1",
-          "Real 2025 USD" = P$tan
+          "2025 USD (inflation-adjusted)" = P$tan
         ),
-        breaks = c("Nominal USD", "Real 2025 USD"),
+        breaks = c("Nominal USD", "2025 USD (inflation-adjusted)"),
         name = "Amount",
         guide = guide_legend(
           override.aes = list(alpha = c(0.9, 0.4))
@@ -198,7 +199,7 @@ for (render_mode in c("light", "dark")) {
         x = "Year of board approval",
         y = "Approved original principal (US$ millions)",
         caption = caption_wb(
-          "Nominal = original principal at approval. Real = adjusted using US GDP deflator. Highlighted years are discussed in the narrative."
+          "Nominal = original principal at approval. Inflation-adjusted = expressed in 2025 USD using the US GDP deflator. Highlighted years are discussed in the narrative."
         )
       ) +
       tico_theme(render_mode) +
